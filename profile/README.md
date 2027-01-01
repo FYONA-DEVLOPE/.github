@@ -12,7 +12,7 @@
 [![Website](https://img.shields.io/badge/Website-dev.fyonacompany.com-9CEF16?style=for-the-badge&labelColor=050505&logo=googlechrome&logoColor=050505)](https://dev.fyonacompany.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@fyona.dev-9CEF16?style=for-the-badge&labelColor=050505&logo=instagram&logoColor=9CEF16)](https://instagram.com/fyona.dev)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+967%20784%20442%20924-9CEF16?style=for-the-badge&labelColor=050505&logo=whatsapp&logoColor=9CEF16)](https://wa.me/967784442924)
-[![Email](https://img.shields.io/badge/Email-info@fyona.dev-9CEF16?style=for-the-badge&labelColor=050505&logo=gmail&logoColor=9CEF16)](mailto:info@fyona.dev)
+[![Email](https://img.shields.io/badge/Email-fyona.dev.care@gmail.com-9CEF16?style=for-the-badge&labelColor=050505&logo=gmail&logoColor=9CEF16)](mailto:fyona.dev.care@gmail.com)
 
 </div>
 
@@ -47,7 +47,7 @@
 
 **Your idea. A digital reality worth seeing.**
 
-📍 Yemen &nbsp;·&nbsp; 🌐 [dev.fyonacompany.com](https://dev.fyonacompany.com) &nbsp;·&nbsp; ✉️ [info@fyona.dev](mailto:info@fyona.dev)
+📍 Yemen &nbsp;·&nbsp; 🌐 [dev.fyonacompany.com](https://dev.fyonacompany.com) &nbsp;·&nbsp; ✉️ [fyona.dev.care@gmail.com](mailto:fyona.dev.care@gmail.com)
 
 <sub>FYONA DEV® — Software · Design · Innovation</sub>
 
