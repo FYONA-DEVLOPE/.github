@@ -1,7 +1,7 @@
 ﻿<div align="center">
 
 <a href="https://dev.fyonacompany.com">
-  <img src="https://raw.githubusercontent.com/FYONA-DEVLOPE/.github/main/profile/banner-en.png" alt="FYONA DEV — Your idea. A digital reality worth seeing." width="100%" />
+  <img src="https://raw.githubusercontent.com/FYONA-DEVLOPE/.github/main/profile/banner-fyona.png" alt="FYONA DEV — Software · Design · Innovation" width="100%" />
 </a>
 
 ### FYONA DEV® · Software Company
@@ -44,8 +44,6 @@
 ---
 
 <div align="center">
-
-**Your idea. A digital reality worth seeing.**
 
 📍 Yemen &nbsp;·&nbsp; 🌐 [dev.fyonacompany.com](https://dev.fyonacompany.com) &nbsp;·&nbsp; ✉️ [fyona.dev.care@gmail.com](mailto:fyona.dev.care@gmail.com)
 
