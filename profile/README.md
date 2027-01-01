@@ -34,6 +34,15 @@
 
 **Understand → Design → Engineer → Launch**
 
+## Our rules for open-source contributions
+
+What any project can expect when it receives a change from us:
+
+- **Confirmed defects only**, after checking that nobody else is already fixing them
+- **Proof with every fix** — a test that fails before the change and passes after it
+- **Respect for each project** — we follow its contribution rules and disclose the use of AI tools
+- **Merged means merged** — we list a contribution only after the project has accepted it
+
 ### The FYONA Standard
 
 - **Designed for you** — every experience is crafted around your brand and your audience
