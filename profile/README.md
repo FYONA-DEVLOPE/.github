@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://dev.fyonacompany.com">
-  <img src="https://raw.githubusercontent.com/FYONA-DEVLOPE/.github/main/profile/banner.png" alt="FYONA DEV — فكرتك. واقع رقمي يستحق أن يُرى." width="100%" />
+  <img src="https://raw.githubusercontent.com/FYONA-DEVLOPE/.github/main/profile/banner.png" alt="FYONA DEV — Your idea. A digital reality worth seeing." width="100%" />
 </a>
 
-### شركة فيونا البرمجية · FYONA DEV®
+### FYONA DEV® · Software Company
 
-**نصمّم ونبرمج مواقع، تطبيقات وأنظمة تحوّل طموحك إلى تجربة حقيقية.**
-**من أول فكرة، إلى آخر تفصيلة.**
+**We design and engineer websites, apps, and systems that turn ambition into reality.**
+**From the first idea to the last detail.**
 
 [![Website](https://img.shields.io/badge/Website-dev.fyonacompany.com-9CEF16?style=for-the-badge&labelColor=050505&logo=googlechrome&logoColor=050505)](https://dev.fyonacompany.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@fyona.dev-9CEF16?style=for-the-badge&labelColor=050505&logo=instagram&logoColor=9CEF16)](https://instagram.com/fyona.dev)
@@ -18,38 +18,36 @@
 
 ---
 
-## 💚 ماذا نبني؟ · What we build
+## What we build
 
-| الخدمة | Service |
+| Service | Details |
 |---|---|
-| مواقع ومنصات إلكترونية | Websites & web platforms |
-| تطبيقات هواتف (Android / iOS) | Mobile apps (Android / iOS) |
-| أنظمة إدارة أعمال (ERP / CRM) | Business systems (ERP / CRM) |
-| ذكاء اصطناعي وأتمتة | AI & automation |
-| بوتات وتكاملات | Bots & integrations |
-| ألعاب وتجارب تفاعلية | Games & interactive experiences |
-| حلول مخصصة | Custom solutions |
+| **Websites & Web Platforms** | Fast, modern, conversion-focused websites and web applications |
+| **Mobile Apps** | Native-quality Android & iOS applications |
+| **Business Systems** | Custom ERP / CRM platforms built around how your company works |
+| **AI & Automation** | Intelligent workflows, assistants, and process automation |
+| **Bots & Integrations** | Chatbots, APIs, and third-party integrations that connect your stack |
+| **Games & Interactive Experiences** | Engaging interactive products and experiences |
+| **Custom Solutions** | Tailored software engineered for your exact needs |
 
-## 🛠️ منهجيتنا · How we work
+## How we work
 
-`نفهم` → `نصمّم` → `نبرمج` → `ننطلق`
+**Understand → Design → Engineer → Launch**
 
-> **Understand → Design → Engineer → Launch**
+### The FYONA Standard
 
-### معايير فيونا · The FYONA Standard
-
-- 💚 **تجربة مصممة لك** — تجربة مصمّمة بعناية تناسب هويتك وجمهورك
-- 🧱 **أساس قابل للنمو** — بنية نظيفة قابلة للتوسّع مع نمو أعمالك
-- 🔍 **عناية خلف الواجهة** — جودة في التفاصيل التي لا يراها أحد
-- 🤝 **شراكة بعد الإطلاق** — دعم ومتابعة بعد إطلاق المشروع
+- **Designed for you** — every experience is crafted around your brand and your audience
+- **Built to scale** — a clean, solid foundation that grows with your business
+- **Care behind the interface** — quality in the details nobody sees
+- **Partnership after launch** — support and iteration after your product ships
 
 ---
 
 <div align="center">
 
-**فكرتك. واقع رقمي يستحق أن يُرى.**
+**Your idea. A digital reality worth seeing.**
 
-📍 اليمن · Yemen &nbsp;·&nbsp; 🌐 [dev.fyonacompany.com](https://dev.fyonacompany.com) &nbsp;·&nbsp; ✉️ [info@fyona.dev](mailto:info@fyona.dev)
+📍 Yemen &nbsp;·&nbsp; 🌐 [dev.fyonacompany.com](https://dev.fyonacompany.com) &nbsp;·&nbsp; ✉️ [info@fyona.dev](mailto:info@fyona.dev)
 
 <sub>FYONA DEV® — Software · Design · Innovation</sub>
 
