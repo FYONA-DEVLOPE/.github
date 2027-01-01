@@ -1,7 +1,7 @@
-<div align="center">
+﻿<div align="center">
 
 <a href="https://dev.fyonacompany.com">
-  <img src="https://raw.githubusercontent.com/FYONA-DEVLOPE/.github/main/profile/banner.png" alt="FYONA DEV — Your idea. A digital reality worth seeing." width="100%" />
+  <img src="https://raw.githubusercontent.com/FYONA-DEVLOPE/.github/main/profile/banner-en.png" alt="FYONA DEV — Your idea. A digital reality worth seeing." width="100%" />
 </a>
 
 ### FYONA DEV® · Software Company
@@ -52,3 +52,4 @@
 <sub>FYONA DEV® — Software · Design · Innovation</sub>
 
 </div>
+
